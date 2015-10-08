@@ -17,6 +17,6 @@ The 1982 Toyota Corolla, which was decomissioned last year, was named Beauregard
 
 Note the example in the text above. Why is "that" correct instead of "which?"
 
-* 문장에서 which는 빼도 문장의 의미가 바뀌지 않음. 문장을 이해하기 위한 절(clause)이 필요할때 that.
+* 문장에서 which는 빼도 문장의 의미가 바뀌지 않음. 문장 이해를 돕는 절(clause)이 필요할 때 that.
 구(phrase) 뒤 콤마(,) 다음에 which.
 
