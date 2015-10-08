@@ -19,13 +19,13 @@ The 1982 Toyota Corolla, which was decomissioned last year, was named Beauregard
 
 Note the example in the text above. Why is "that" correct instead of "which?"
 
-* 문장에서 which는 빼도 문장의 의미가 바뀌지 않음. 문장 이해를 돕는 절(clause)이 필요할 때 that.
-구(phrase) 뒤 콤마(,) 다음에 which.
+* 문장에서 which는 빼도 문장의 의미가 바뀌지 않음. 문장 이해를 돕는 절(clause)이 필요할 때 `that`.
+구(phrase) 뒤 콤마(,) 다음에 `which`.
 
 
 Keep "only" close to its clause. If you use the word "only," push it as close as possible to the clause to which it applies.
 
-* "only"를 해당 절(clause) 옆에 두자.
+* `only`를 해당 절(clause) 옆에 두자.
 
 
 If you have one subject and two predicates, do not separate the predicates with a comma.
@@ -46,4 +46,4 @@ Laundry lists of references are often worthless. Avoid things like, "Many people
 Avoid "very." I believe it was Mark Twain who said, "Substitute d--n every time you're inclined to write 'very'; your editor will delete it and the writing will be just as it should be."
 While you are at it, avoid "attempts". You do things in research papers. You might be more or less successful at doing those things, but don't weasel-word it.
 
-* "very" 남발하지 말 것. 두리뭉실 뭉뜽거리지 말자.
+* `very` 남발하지 말 것. 두리뭉실 뭉뜽거리지 말자.
