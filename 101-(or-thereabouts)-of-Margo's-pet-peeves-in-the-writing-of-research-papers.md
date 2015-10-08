@@ -20,7 +20,7 @@ The 1982 Toyota Corolla, which was decomissioned last year, was named Beauregard
 Note the example in the text above. Why is "that" correct instead of "which?"
 
 * 문장에서 which는 빼도 문장의 의미가 바뀌지 않음. 문장 이해를 돕는 절(clause)이 필요할 때 `that`.
-구(phrase) 뒤 콤마(,) 다음에 `which`.
+콤마(,)로 나뉜 구(phrase) 다음에 `which`.
 
 
 Keep "only" close to its clause. If you use the word "only," push it as close as possible to the clause to which it applies.
