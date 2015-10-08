@@ -56,7 +56,18 @@ While you are at it, avoid "attempts". You do things in research papers. You mig
 
 Avoid passive voice. It is significantly easier and more enjoyable to read technical prose written in the active voice.
 
-수동 표현(passive voice)은 자제하자. 이해하기 쉽고도 즐겁게 읽을 수 있는 능동 표현(active voice)을 쓰세요.
+* 수동 표현(passive voice)은 자제하자. 이해하기 쉽고도 즐겁게 읽을 수 있는 능동 표현(active voice)을 쓰세요.
 
+
+###### 나중에
 
 Your paper should not read as a murder mystery. Tell the reader in the beginning, that's in the abstract, what the significant results of the research are. There is nothing more frustrating than reading a paper wondering the whole time what you're going to see.
+Use fewer and less appropriately. Fewer implies that you are describing a discrete quantity while less implies a continuous one. So, you might have fewer people or things, but you might have less inclination or less clutter in your room.
+Impact is probably the most over-used term in technical papers today. People use it as a verb, they use it as a noun. I use it to describe wisdom teeth (impacted). Just avoid it. Use affect(s) and effect(s) (details).
+Another phrase I despise is "seeks to." Disks seek to places, but research papers don't; research projects don't; and you shouldn't either.
+"And so" should almost always be replaced by "so," and so just do it that way.
+Ah yes, another phrase to avoid, "We/I argue ..." Don't argue with your reader. You might point out or note things. You might try to persuade the reader. But mostly you want the prose to do that for you without telling the reader that you're trying to pull a fast one over on him or her.
+Run a spell checker. It won't catch everything, but it should catch the things that will embarrass you.
+Assume that your readers are going to believe you and agree with you instead of trying to convince them of something before you've even presented it. Say, "The sun rises in the East, because the earth rotates in an easternly direction." instead of, "Because the earth rotates in an easternly direction, the sun rises in the East." In the first case, if the reader agrees with your statement s/he will skim over your explanation and simply nod. In the latter, you're providing an explanation out of context and the reader is going to think about it and try to decide if s/he agrees with you before going on to read the point that you actually care about. And the point that you care about is your statement, not the explanation.
+Focus on the four C's: Writing should be Concise, Crisp, Clear, and (grammatically) Correct.
+Composed of versus Comprises: A big thing is composed of little things. A bunch of little things comprise a big thing. Get this right.
