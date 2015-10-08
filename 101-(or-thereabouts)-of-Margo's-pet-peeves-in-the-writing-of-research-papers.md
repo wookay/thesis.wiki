@@ -52,3 +52,11 @@ Avoid "very." I believe it was Mark Twain who said, "Substitute d--n every time 
 While you are at it, avoid "attempts". You do things in research papers. You might be more or less successful at doing those things, but don't weasel-word it.
 
 * `very` 남발하지 말 것. 두리뭉실 뭉뜽거리지 말자.
+
+
+Avoid passive voice. It is significantly easier and more enjoyable to read technical prose written in the active voice.
+
+수동 표현(passive voice)은 자제하자. 이해하기 쉽고도 즐겁게 읽을 수 있는 능동 표현(active voice)을 쓰세요.
+
+
+Your paper should not read as a murder mystery. Tell the reader in the beginning, that's in the abstract, what the significant results of the research are. There is nothing more frustrating than reading a paper wondering the whole time what you're going to see.
