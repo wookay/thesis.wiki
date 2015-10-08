@@ -22,6 +22,11 @@ Note the example in the text above. Why is "that" correct instead of "which?"
 * 문장에서 which는 빼도 문장의 의미가 바뀌지 않음. 문장 이해를 돕는 절(clause)이 필요할 때 `that`.
 콤마(,)로 나뉜 구(phrase) 다음에 `which`.
 
+```
+++ The car that is in the garage is broken. 
+++ The 1982 Toyota Corolla, which was decomissioned last year, was named Beauregard.
+```
+
 
 Keep "only" close to its clause. If you use the word "only," push it as close as possible to the clause to which it applies.
 
